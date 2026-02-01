@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Media Hub",
+    "slug": "media-hub-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTabletMode": true,
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "This app uses local network to stream video content.",
+        "NSBonjourServiceTypes": [
+          "_http._tcp",
+          "_https._tcp"
+        ]
+      }
+    },
+    "android": {
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#6366f1"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "11324e78-5b7b-4fef-b36a-489adb4656df"
+      }
+    }
+  }
+}
