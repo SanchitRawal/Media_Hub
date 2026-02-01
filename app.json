@@ -11,15 +11,20 @@
         "NSLocalNetworkUsageDescription": "This app uses local network to stream video content.",
         "NSBonjourServiceTypes": [
           "_http._tcp",
+          "_https._tcp",
+          "_http._tcp",
           "_https._tcp"
-        ]
-      }
+        ],
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "bundleIdentifier": "com.sanchit.rawal.mediahubapp"
     },
     "android": {
       "permissions": [
         "android.permission.INTERNET",
         "android.permission.POST_NOTIFICATIONS"
-      ]
+      ],
+      "package": "com.sanchit.rawal.mediahubapp"
     },
     "plugins": [
       [
